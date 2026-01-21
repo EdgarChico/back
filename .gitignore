@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+__pycache__/
+
+# Configuración local
+.env
+firebase-key.json
+# Archivos temporales
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+
+# VSCode
+.vscode/
